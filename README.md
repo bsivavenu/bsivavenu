@@ -33,13 +33,6 @@ I'm a passionate Data Scientist with **6 years of experience** building intellig
 
 ---
 
-## 📊 GitHub Stats
-
-![Siva Venu's GitHub Stats](https://github-readme-stats.vercel.app/api?username=bsivavenu&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bsivavenu&layout=compact&theme=default&hide_border=true)
-
----
 
 ## 📫 Connect with Me
 
